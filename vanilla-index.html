@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batiq — Järva idéer. Klanderfritt.</title>
+  <meta name="description" content="We craft digital experiences that stand out. Graphic design and web design studio.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="vanilla-styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <button class="logo" data-scroll="hero">batiq.</button>
+      
+      <div class="nav-links">
+        <button data-scroll="hero" class="nav-link active">Hem</button>
+        <button data-scroll="about" class="nav-link">Om oss</button>
+        <button data-scroll="services" class="nav-link">Tjänster</button>
+        <button data-scroll="contact" class="nav-link">Kontakt</button>
+      </div>
+
+      <button class="mobile-menu-btn">Menu</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content fade-in">
+      <h1 class="hero-title">
+        Framtidssäkra din
+        <br>
+        <span class="accent">digitala närvaro</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Dags att ge ditt företag den uppmärksamhet det förtjänar?<br> 
+        Batiq skapar träffsäkra grafiska profiler, tilltalande hemsidor och hjälper dig att forma en visuell identited som lyfter ditt företag.
+      </p>
+
+      <button class="hero-cta" data-scroll="services">
+        <span>Våra tjänster</span>
+      </button>
+    </div>
+
+    <div class="scroll-indicator">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section">
+    <div class="section-container">
+      <div class="about-header fade-in-scroll">
+        <h2 class="section-title">
+          Bold ideas.
+          <br>
+          <span class="accent">Clean execution.</span>
+        </h2>
+        <p class="about-description">
+          We're a tight-knit team of designers and developers who believe that great design
+          doesn't need to shout. It just needs to be unforgettable. Based in Stockholm, working
+          worldwide.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-member fade-in-scroll">
+          <div class="team-card">
+            <h3 class="team-name">Alex</h3>
+            <p class="team-role">Creative Director</p>
+            <p class="team-description">The pixel perfectionist</p>
+          </div>
+        </div>
+
+        <div class="team-member fade-in-scroll">
+          <div class="team-card">
+            <h3 class="team-name">Mika</h3>
+            <p class="team-role">Lead Designer</p>
+            <p class="team-description">Chaos coordinator & strategist</p>
+          </div>
+        </div>
+
+        <div class="team-member fade-in-scroll">
+          <div class="team-card">
+            <h3 class="team-name">Sam</h3>
+            <p class="team-role">Developer</p>
+            <p class="team-description">Code poet & animation wizard</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services-section">
+    <div class="section-container">
+      <h2 class="section-title text-center fade-in-scroll">
+        Choose your <span class="accent">vibe</span>
+      </h2>
+
+      <div class="pricing-grid">
+        <!-- Small Package -->
+        <div class="pricing-card fade-in-scroll">
+          <div class="pricing-header">
+            <h3 class="package-name">Small</h3>
+            <div class="package-price">
+              <span class="price-amount">35 000</span>
+              <span class="price-currency">kr</span>
+            </div>
+          </div>
+
+          <ul class="features-list">
+            <li><span class="check">✓</span>Logo design</li>
+            <li><span class="check">✓</span>Color palette</li>
+            <li><span class="check">✓</span>Typography system</li>
+            <li><span class="check">✓</span>Basic brand guidelines</li>
+            <li><span class="check">✓</span>2 revision rounds</li>
+          </ul>
+
+          <button class="package-btn">Choose Small</button>
+        </div>
+
+        <!-- Medium Package (Featured) -->
+        <div class="pricing-card featured fade-in-scroll">
+          <div class="featured-badge">POPULAR</div>
+          
+          <div class="pricing-header">
+            <h3 class="package-name">Medium</h3>
+            <div class="package-price">
+              <span class="price-amount">85 000</span>
+              <span class="price-currency">kr</span>
+            </div>
+          </div>
+
+          <ul class="features-list">
+            <li><span class="check">✓</span>Full brand identity</li>
+            <li><span class="check">✓</span>Web design (5 pages)</li>
+            <li><span class="check">✓</span>Design system</li>
+            <li><span class="check">✓</span>Social media templates</li>
+            <li><span class="check">✓</span>4 revision rounds</li>
+            <li><span class="check">✓</span>3 months support</li>
+          </ul>
+
+          <button class="package-btn featured-btn">Choose Medium</button>
+        </div>
+
+        <!-- Large Package -->
+        <div class="pricing-card fade-in-scroll">
+          <div class="pricing-header">
+            <h3 class="package-name">Large</h3>
+            <div class="package-price">
+              <span class="price-amount">150 000+</span>
+              <span class="price-currency">kr</span>
+            </div>
+          </div>
+
+          <ul class="features-list">
+            <li><span class="check">✓</span>Complete brand package</li>
+            <li><span class="check">✓</span>Custom website</li>
+            <li><span class="check">✓</span>Advanced animations</li>
+            <li><span class="check">✓</span>Content strategy</li>
+            <li><span class="check">✓</span>Unlimited revisions</li>
+            <li><span class="check">✓</span>12 months support</li>
+          </ul>
+
+          <button class="package-btn">Choose Large</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="section-container">
+      <div class="contact-content">
+        <h2 class="section-title text-center fade-in-scroll">
+          Ready when <span class="accent">you are</span>
+        </h2>
+
+        <a href="mailto:hello@studio.com" class="email-link fade-in-scroll">
+          hello@studio.com
+          <span class="arrow">→</span>
+        </a>
+
+        <form class="contact-form fade-in-scroll">
+          <input type="text" placeholder="Ditt namn / Projekt" required>
+          <input type="email" placeholder="Din e-post" required>
+          <button type="submit" class="form-submit">Send</button>
+        </form>
+      </div>
+
+      <footer class="footer">
+        <p class="copyright">© 2025 Studio. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Instagram">I</a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">L</a>
+          <a href="#" class="social-icon" aria-label="Behance">B</a>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <script src="vanilla-script.js"></script>
+</body>
+</html>
